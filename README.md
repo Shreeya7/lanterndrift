@@ -1,9 +1,13 @@
 # Lantern Drift — 灯籠流し
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-f5b962.svg)](./LICENSE)
+[![Live Demo](https://img.shields.io/badge/Play%20Live-GitHub%20Pages-ffbe55.svg)](https://shreeya7.github.io/lanterndrift/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178c6.svg)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-6-646cff.svg)](https://vitejs.dev/)
 [![CI & Deploy](https://img.shields.io/badge/CI-GitHub%20Pages-2ea44f.svg)](./.github/workflows/deploy.yml)
+
+> **Play Live:** https://shreeya7.github.io/lanterndrift/  
+> **Repository:** https://github.com/Shreeya7/lanterndrift
 
 An ethereal, multi-page festival sanctuary & interactive 2D game inspired by **Japan's Tōrō Nagashi** (floating river wish lanterns), **Thailand's Yi Peng** (sky-rising lanterns), and **summer Fūrin wind chimes**.
 
@@ -197,7 +201,7 @@ See [docs/ARCHITECTURE.md](./docs/ARCHITECTURE.md) for mathematical details on t
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/lanterndrift.git
+git clone https://github.com/Shreeya7/lanterndrift.git
 cd lanterndrift
 
 # 2. Install dependencies
