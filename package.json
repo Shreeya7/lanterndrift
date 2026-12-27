@@ -1,0 +1,17 @@
+{
+  "name": "lantern-drift",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A serene yet strategic 2D festival game inspired by Tōrō Nagashi and Yi Peng, where you paint river currents and harmonize floating wish lanterns.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2",
+    "vite": "^6.2.0"
+  }
+}
